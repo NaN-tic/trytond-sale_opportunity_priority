@@ -57,3 +57,7 @@ msgstr "Prioridades"
 msgctxt "view:sale.opportunity.priority:"
 msgid "Priority"
 msgstr "Prioridad"
+
+msgctxt "model:sale.opportunity.priority,string:"
+msgid "Sale Opportunity Priority"
+msgstr "Prioridad"
